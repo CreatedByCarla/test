@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+:root {
+  --color-cobalt: #0f45bd;
+  --color-cream: #eee8d6;
+  --color-tangerine: #ff8743;
+}
+
+@theme inline {
+  --color-cobalt: var(--color-cobalt);
+  --color-cream: var(--color-cream);
+  --color-tangerine: var(--color-tangerine);
+  --font-heading: var(--font-bricolage);
+  --font-body: var(--font-lexend);
+}
+
+body {
+  font-family: var(--font-body), Lexend, sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading), "Bricolage Grotesque", sans-serif;
+  font-weight: 700;
+}
